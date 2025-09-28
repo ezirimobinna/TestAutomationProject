@@ -1,0 +1,16 @@
+2025-08-24 06:22:46.044 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\TestAutomationProject\test-output\testng-failed.xml] otherwise TestNG may fail or not work as expected.
+2025-08-24 06:22:46.508 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\TestAutomationProject\test-output\testng-failed.xml
+
+2025-08-24 06:23:48.367 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:48.367 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:48.427 [main] INFO  testCases.TC003_LoginDDT - Click on login
+2025-08-24 06:23:48.427 [main] INFO  testCases.TC003_LoginDDT - Click on login
+2025-08-24 06:23:53.856 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:53.856 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:53.858 [main] INFO  testCases.TC003_LoginDDT - Click on login
+2025-08-24 06:23:53.858 [main] INFO  testCases.TC003_LoginDDT - Click on login
+2025-08-24 06:23:58.350 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:58.350 [main] INFO  testCases.TC003_LoginDDT - ******** starting TC_003_LoginDDT *********
+2025-08-24 06:23:58.351 [main] INFO  testCases.TC003_LoginDDT - Click on login
+2025-08-24 06:23:58.351 [main] INFO  testCases.TC003_LoginDDT - Click on login

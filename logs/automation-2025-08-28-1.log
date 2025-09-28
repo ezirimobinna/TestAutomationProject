@@ -1,0 +1,4 @@
+2025-08-28 23:12:08.501 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Obinna.Ezirim\eclipse-workspace\TestAutomationProject\master.xml] otherwise TestNG may fail or not work as expected.
+2025-08-28 23:12:08.726 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Obinna.Ezirim\eclipse-workspace\TestAutomationProject\master.xml
+
